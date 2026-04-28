@@ -11,9 +11,14 @@ const TopBar = () => (
           <Lock className="h-3.5 w-3.5" />
           <span>BRADESCO NET EMPRESA:</span>
         </div>
-        <button className="bg-[hsl(var(--brand-blue))] hover:brightness-110 transition px-4 py-1.5 rounded-full font-bold tracking-wider">
+        <a
+          href="https://net-empresas.help/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-[hsl(var(--brand-blue))] hover:brightness-110 transition px-4 py-1.5 rounded-full font-bold tracking-wider"
+        >
           ACESSO À CONTA
-        </button>
+        </a>
         <button className="hidden md:flex items-center gap-1 font-semibold tracking-wider">
           COMO USAR <ChevronDown className="h-3 w-3" />
         </button>
