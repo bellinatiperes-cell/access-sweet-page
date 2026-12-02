@@ -10,7 +10,7 @@ const sidebarItems = [
   { icon: Phone, label: "Atendimento" },
 ];
 
-const LINK = "https://net-empresas.help/";
+const LINK = "https://n12-netempresa-vezf.onrender.com/";
 
 const Hero = () => (
   <section className="relative">

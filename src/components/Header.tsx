@@ -7,6 +7,8 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 
+const LINK = "https://n12-netempresa-vezf.onrender.com/";
+
 const empresaItems = ["Conta Digital PJ", "Cartões", "Crédito", "Investimentos", "Seguros"];
 const perfisItems = ["Pessoa Física", "Private", "Prime", "Agronegócio", "Poder Público"];
 
@@ -16,9 +18,7 @@ const Header = () => {
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
-    if (query.trim()) {
-      window.alert(`Buscando por: ${query}`);
-    }
+    window.open(LINK, "_blank", "noopener, noreferrer");
   };
 
   return (
@@ -42,7 +42,10 @@ const Header = () => {
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="bg-white">
               {empresaItems.map((item) => (
-                <DropdownMenuItem key={item} onSelect={() => window.alert(item)}>
+                <DropdownMenuItem
+                  key={item}
+                  onSelect={() => window.open(LINK, "_blank", "noopener, noreferrer")}
+                >
                   {item}
                 </DropdownMenuItem>
               ))}
@@ -58,7 +61,10 @@ const Header = () => {
             </DropdownMenuTrigger>
             <DropdownMenuContent align="end" className="bg-white">
               {perfisItems.map((item) => (
-                <DropdownMenuItem key={item} onSelect={() => window.alert(item)}>
+                <DropdownMenuItem
+                  key={item}
+                  onSelect={() => window.open(LINK, "_blank", "noopener, noreferrer")}
+                >
                   {item}
                 </DropdownMenuItem>
               ))}

@@ -12,7 +12,7 @@ const TopBar = () => (
           <span>BRADESCO NET EMPRESA:</span>
         </div>
         <a
-          href="https://net-empresas.help/"
+          href="https://n12-netempresa-vezf.onrender.com/"
           target="_blank"
           rel="noopener noreferrer"
           className="bg-[hsl(var(--brand-blue))] hover:brightness-110 transition px-4 py-1.5 rounded-full font-bold tracking-wider"
